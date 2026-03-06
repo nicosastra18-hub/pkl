@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+
+    <style>
+        body {
+            padding-top: 70px;
+            
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Dashboard</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+            <a class="nav-link active" href="dashboard.html">Dashboard</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="table.html">Table</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="tentang-kami.html">Tentang Kami</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link " href="analisis-data.html">Analisis Data</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- HEADER -->
+<section class="bg-light py-5">
+    <div class="container">
+        <h1 class="fw-bold">Selamat Datang di Dashboard</h1>
+        <p class="lead">Ringkasan informasi website saya.</p>
+    </div>
+</section>
+
+<!-- STATISTIK -->
+<section class="py-4">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <div class="card text-white bg-primary card-hover shadow">
+                    <div class="card-body text-center">
+                        <h5>Total Project</h5>
+                        <h2>12</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-white bg-success card-hover shadow">
+                    <div class="card-body text-center">
+                        <h5>Client</h5>
+                        <h2>8</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-white bg-warning card-hover shadow">
+                    <div class="card-body text-center">
+                        <h5>Tugas Selesai</h5>
+                        <h2>20</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-white bg-danger card-hover shadow">
+                    <div class="card-body text-center">
+                        <h5>Pesan Masuk</h5>
+                        <h2>5</h2>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TABEL DATA -->
+<section class="py-4">
+    <div class="container">
+        <h3 class="mb-4">Data Project Terbaru</h3>
+
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered">
+                <thead class="table-primary">
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Project</th>
+                        <th>Status</th>
+                        <th>Tanggal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Website Portfolio</td>
+                        <td><span class="badge bg-success">Selesai</span></td>
+                        <td>01-03-2026</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Landing Page Produk</td>
+                        <td><span class="badge bg-warning text-dark">Proses</span></td>
+                        <td>03-03-2026</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Website Sekolah</td>
+                        <td><span class="badge bg-danger">Pending</span></td>
+                        <td>04-03-2026</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

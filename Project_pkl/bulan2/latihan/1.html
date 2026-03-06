@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard V1</title>
+
+<style>
+body{
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== WRAPPER ===== */
+.wrapper{
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* ===== HEADER ===== */
+.header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.header p{
+    color: #555;
+}
+
+/* ===== SEMUA BOX ===== */
+.container,
+.stats-box{
+    margin: 25px 0;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+/* ===== JUDUL DALAM BOX ===== */
+.container h2{
+    border-left: 5px solid #00bcd4;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+
+/* ===== TABLE ===== */
+table{
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+th{
+    background:#00bcd4;
+    color:#fff;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #f0f0f0;
+    text-align:center;
+}
+
+tr:hover td{
+    background:#f4fbfd;
+}
+
+/* ===== STATISTIK ===== */
+.stats-box{
+    text-align: center;
+}
+
+.stats-number{
+    font-size: 42px;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #00b894;
+}
+
+.chart{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 200px;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.bar{
+    width: 45px;
+    background: linear-gradient(to top, #00bcd4, #2196f3);
+    border-radius: 8px 8px 0 0;
+    transition: height 0.5s ease;
+}
+
+/* ===== IMAGE ===== */
+.container img{
+    width: 200px;
+    display: block;
+    margin: auto;
+}
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+    <div class="header">
+        <h1>Dashboard V1</h1>
+        <p>Selamat datang di dashboard versi 1.0! Di sini Anda dapat mengelola data dan melihat statistik terbaru.</p>
+    </div>
+
+    <div class="container">
+        <h2>Fitur Utama</h2><hr>
+        <ul>
+            <li>Manajemen Data: Tambah, edit, dan hapus data dengan mudah.</li>
+            <li>Statistik Real-time: Lihat grafik dan laporan terbaru.</li>
+            <li>Sekolah : SMK KRIAN 1 SIDOARJO</li>
+        </ul>
+    </div>
+
+    <div class="stats-box">
+        <h2>Statistik Real-Time</h2>
+        <div>Total Pengunjung</div>
+        <div class="stats-number" id="totalUser">0</div>
+
+        <div class="chart">
+            <div class="bar" style="height:60px;"></div>
+            <div class="bar" style="height:90px;"></div>
+            <div class="bar" style="height:120px;"></div>
+            <div class="bar" style="height:80px;"></div>
+            <div class="bar" style="height:100px;"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>Pantun</h2><hr>
+        <p>Kamu adalah CSS di HTML-ku. Tanpa kamu, hidupku cuma kerangka kosong tanpa warna.</p>
+    </div>
+
+    <div class="container">
+        <h2>Data User</h2><hr>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Nama</th>
+                <th>Email</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Alice</td>
+                <td>alice@example.com</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Bob</td>
+                <td>bob@example.com</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="container">
+        <h2>Logo Reizen Store V.1</h2>
+        <img src="../img/logo.png" alt="logo">
+    </div>
+
+    <div class="container">
+        <h2>Manajemen Data</h2><hr>
+        <p>Gunakan fitur manajemen data untuk menambah, mengedit, atau menghapus data sesuai kebutuhan Anda.</p>
+    </div>
+
+    <div class="container">
+        <h2>Kesimpulan</h2><hr>
+        <p>Dashboard ini memberikan gambaran umum tentang data dan statistik untuk membantu pengambilan keputusan.</p>
+    </div>
+
+</div>
+
+
+<script>
+let total = 0;
+const totalUser = document.getElementById("totalUser");
+const bars = document.querySelectorAll(".bar");
+
+setInterval(() => {
+    total += Math.floor(Math.random() * 10);
+    totalUser.textContent = total;
+
+    bars.forEach(bar => {
+        const randomHeight = Math.floor(Math.random() * 200) + 20;
+        bar.style.height = randomHeight + "px";
+    });
+
+}, 1000);
+</script>
+
+</body>
+</html>

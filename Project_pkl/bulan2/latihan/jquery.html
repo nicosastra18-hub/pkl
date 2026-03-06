@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Latihan</title>
+
+    <!-- CDN jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 30px;
+            background: #f2f2f2;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            background: blue;
+            margin-top: 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        button {
+            margin: 5px;
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Latihan Jquery</h2>
+    <button id="restart">Restart</button>
+    <button id="hide">Hide</button>
+    <button id="show">Show</button>
+    <button id="fade">Fade</button>
+    <button id="slide">Slide</button>
+    <button id="animate">Animate</button>
+    <button id="color">Ganti Warna</button>
+
+    <div class="box">BOX</div>
+
+    <script>
+        $(document).ready(function () {
+
+            // Hide
+            $("#hide").click(function () {
+                $(".box").hide();
+            });
+
+            // Show
+            $("#show").click(function () {
+                $(".box").show();
+            });
+
+            // Fade
+            $("#fade").click(function () {
+                $(".box").fadeToggle();
+            });
+
+            // Slide
+            $("#slide").click(function () {
+                $(".box").slideToggle();
+            });
+
+            // Animate
+            $("#animate").click(function () {
+                $(".box").animate({
+                    width: "320px",
+                    height: "320px"
+                });
+            });
+
+            $("#restart").click(function () {
+                $(".box").css("background", "blue");
+                $(".box").animate({
+
+                    width: "200px",
+                    height: "200px"
+                });
+
+            });
+
+            // Change CSS
+            $("#color").click(function () {
+                $(".box").css("background", "red");
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

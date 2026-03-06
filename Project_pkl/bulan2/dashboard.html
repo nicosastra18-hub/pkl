@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="icon" type="img/png" href="../img/home.jpg">
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f6f8;
+      height:100vh;
+      overflow:hidden;
+    }
+
+    .app{
+      display:flex;
+      height:100vh;
+    }
+
+    /* SIDEBAR LOCK */
+    .sidebar{
+      position:fixed;
+      top:0;
+      left:0;
+      width:200px;
+      height:100vh;
+      background:#ffffff;
+      padding:20px;
+      box-shadow:2px 0 10px rgba(0,0,0,0.05);
+    }
+
+    .sidebar h2{
+      margin-bottom:20px;
+    }
+
+    .sidebar a{
+      display:block;
+      color:#333;
+      text-decoration:none;
+      margin-bottom:12px;
+    }
+
+    /* MAIN BISA SCROLL */
+    .main{
+      margin-left:200px; /* ngasih ruang buat sidebar */
+      flex:1;
+      padding:25px;
+      height:100vh;
+      overflow-y:auto;
+    }
+
+    /* BANNER VIDEO */
+    .banner{
+      position:relative;
+      height:260px;
+      border-radius:12px;
+      overflow:hidden;
+      margin-bottom:20px;
+    }
+
+    .banner video{
+      position:absolute;
+      inset:0;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .banner::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.5);
+    }
+
+    .banner-text{
+      position:relative;
+      z-index:1;
+      color:#fff;
+      padding:30px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+      gap:15px;
+      padding:10px;
+    }
+
+    .card{
+      background:white;
+      padding:15px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.05);
+      text-align:center;
+    }
+
+    .card a{
+    text-decoration:none;
+    color:#333;
+    display:block;
+    width:100%;
+    height:100%;
+    }
+
+    .card:hover{
+      transform: translateY(-4px);
+      transition: 0.2s;
+      background:#f0f8ff;
+    }
+
+    /* FOOTER SIDEBAR */
+    .sidebar-footer{
+      position:absolute;
+      bottom:15px;
+      left:20px;
+      font-size:12px;
+      color:#888;
+    }
+
+    .sidebar a.active{
+      background:#0bcaff4e;
+      border:1px solid #00b4e6;
+      padding:5px 10px;
+      border-radius:10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- SIDEBAR (TETAP DI TEMPAT) -->
+    <div class="sidebar">
+  <h2>Dashboard</h2>
+
+  <a href="../bulan2/dashboard.html" class="active">Dashboard</a>
+      <a href="../bulan1/Biodata.html">Bio data</a>
+      <a href="../bulan2/DOM.html" >Table</a>
+      <a href="../bulan2/array.html">Table</a>
+      <a href="../bulan2/sosmed.html">Sosmed</a>
+  <!-- FOOTER SIDEBAR -->
+  <div class="sidebar-footer">
+    © 2026
+   ; Project PKL RPL
+  </div>
+</div>
+
+
+    <!-- MAIN (BISA SCROLL) -->
+    <div class="main">
+
+      <div class="banner">
+        <video autoplay muted loop>
+          <source src="../video/dashboard.mp4" type="video/mp4">
+        </video>
+        <div class="banner-text">
+          <h1>Welcome To Dashboard Admin</h1>
+          <p></p>
+        </div>
+      </div>
+
+      <h3>List Data</h3>
+<div class="cards">
+
+  <div class="card">
+    <a href="../../Website/tokoonline/adminpanel/login.php">
+      Toko Online
+    </a>
+  </div>
+
+
+  <div class="card">
+    <a href="../../Website/portofolioo/index.html">
+      Portofolio
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="../../Absensi/absen.php">
+     Absensi Kelas
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="../../Website/pendaftaraansiswa/index.php">
+      Pendaftaraan Siswa
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="../../raizen-id/index.html">
+      Jasa joki website & desain
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="../../Kantin-V1/index.html">
+       Kantin Online
+    </a>
+  </div>
+
+</div>
+
+
+    </div>
+  </div>
+</body>
+</html>

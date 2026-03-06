@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Table</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+    <!-- Bootstrap JS -->
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        table {
+            text-align: center;
+        }
+
+        img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Table</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+            <a class="nav-link" href="dashboard.html">Dashboard</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" href="table.html">Table</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="tentang-kami.html">Tentang Kami</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link " href="analisis-data.html">Analisis Data</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- TABLE CONTENT -->
+<div class="container mt-5 pt-5">
+    <h3 class="text-center mb-4">Data Penduduk</h3>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped table-hover">
+            <thead class="table-primary">
+                <tr>
+                    <th>No</th>
+                    <th>Nama Penduduk</th>
+                    <th>Time</th>
+                    <th>Hari</th>
+                    <th>Tanggal</th>
+                    <th>Foto</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Rahmatullah Sastra Ardiansyah</td>
+                    <td>07:00</td>
+                    <td>Senin</td>
+                    <td>01-03-2026</td>
+                    <td><img src="../../img/avataar.png" alt="foto"></td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Raizen</td>
+                    <td>02:00</td>
+                    <td>Selasa</td>
+                    <td>21-03-2026</td>
+                    <td><img src="../../img/avatar2.jpg" alt="foto"></td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Siti Aisyah</td>
+                    <td>09:30</td>
+                    <td>Rabu</td>
+                    <td>25-03-2026</td>
+                    <td><img src="../../img/avatar2.jpg" alt="foto"></td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Ahmad Fauzan</td>
+                    <td>13:15</td>
+                    <td>Kamis</td>
+                    <td>28-03-2026</td>
+                    <td><img src="../../img/avataar.png" alt="foto"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+
+</body>
+</html>

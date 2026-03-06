@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#141e30,#243b55);
+  color: white;
+  text-align: center;
+}
+
+.hidden { display: none; }
+
+#menu {
+  margin-top: 100px;
+}
+
+button {
+  padding: 12px 25px;
+  margin: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: gold;
+}
+
+#board {
+  width: 90vmin;
+  height: 90vmin;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(10,1fr);
+  border: 4px solid white;
+}
+
+.cell {
+  border: 1px solid rgba(255,255,255,0.3);
+  font-size: 12px;
+  position: relative;
+}
+
+.player {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 2px;
+}
+
+.p1 { background: red; }
+.p2 { background: yellow; }
+.p3 { background: cyan; }
+
+.dice-area {
+  margin-top: 20px;
+}
+
+#diceImg {
+  width: 80px;
+  transition: transform 0.4s;
+}
